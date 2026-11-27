@@ -10,3 +10,5 @@
 - [Семинар 7 - NER, Pretrained language models](Seminar%207)
 - [Семинар 8 - Large language models](Seminar%208)
 - [Семинар 9 - Seq2Seq Transformers](Seminar9)
+- [Семинар 10 - Bi and cross-encoders](Seminar%210)
+- [Семинар 11 - RAG](Seminar%211)
